@@ -34,8 +34,6 @@
 		"privacy"
 	],
 	"overrides": {
-		"eslint-plugin-n": {
-			"minimatch": "^11.0.19"
-		}
+		"eslint-plugin-n": "17.24.0"
 	}
 }
